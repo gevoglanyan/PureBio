@@ -1,0 +1,115 @@
+.section {
+  background: rgba(180, 0, 255, 0.04);
+  border-top: 1px solid rgba(180, 0, 255, 0.12);
+  border-bottom: 1px solid rgba(180, 0, 255, 0.12);
+  padding: 80px 60px;
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dCard {
+  border-radius: 14px;
+  padding: 24px 28px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border: 1px solid rgba(180, 0, 255, 0.15);
+  background: rgba(255, 255, 255, 0.02);
+}
+.dCard.new {
+  background: linear-gradient(135deg, rgba(255, 45, 120, 0.09), rgba(180, 0, 255, 0.09));
+  border-color: rgba(255, 45, 120, 0.4);
+  box-shadow: 0 0 30px rgba(255, 45, 120, 0.1);
+}
+
+.dIcon {
+  width: 52px; height: 52px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  background: linear-gradient(135deg, rgba(255, 45, 120, 0.2), rgba(180, 0, 255, 0.1));
+  border: 1px solid rgba(255, 45, 120, 0.3);
+}
+
+.dLabel {
+  font-family: 'Space Mono', monospace;
+  font-size: 8px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--hot);
+  opacity: 0.8;
+  margin-bottom: 4px;
+}
+
+.dValue {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 2px;
+}
+
+.dPer {
+  font-size: 11px;
+  font-weight: 300;
+  color: var(--muted);
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.heading {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 36px;
+  font-weight: 900;
+  line-height: 1.1;
+}
+.heading span {
+  background: linear-gradient(90deg, var(--hot), var(--purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.body {
+  font-size: 14px;
+  font-weight: 300;
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+.note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: rgba(218, 0, 255, 0.07);
+  border: 1px solid rgba(218, 0, 255, 0.2);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+.note span { font-size: 18px; }
+.note p {
+  font-size: 12px;
+  font-weight: 300;
+  color: var(--muted);
+  line-height: 1.6;
+}

@@ -1,0 +1,72 @@
+.section {}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.card {
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(180, 0, 255, 0.2);
+  background: rgba(16, 0, 37, 0.6);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5), 0 0 40px rgba(255, 45, 120, 0.15);
+}
+
+.img {
+  width: 100%;
+  display: block;
+}
+
+.info {
+  padding: 20px 22px 22px;
+  border-top: 1px solid rgba(180, 0, 255, 0.15);
+}
+
+.name {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 15px;
+  font-weight: 900;
+  background: linear-gradient(90deg, #fff, var(--hot));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 4px;
+}
+
+.size {
+  font-family: 'Space Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: var(--electric);
+  opacity: 0.6;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.price {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 22px;
+  font-weight: 900;
+  color: #fff;
+  text-shadow: 0 0 12px rgba(255, 45, 120, 0.4);
+  margin-bottom: 14px;
+}
+.price span {
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--muted);
+  font-family: 'Syne', sans-serif;
+}
+
+.buyBtn {
+  display: block;
+  width: 100%;
+  text-align: center;
+}

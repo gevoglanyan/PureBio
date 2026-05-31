@@ -1,0 +1,88 @@
+.nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 60px;
+  background: rgba(6, 0, 16, 0.7);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(180, 0, 255, 0.1);
+  transition: background 0.3s, border-color 0.3s;
+}
+.nav.scrolled {
+  background: rgba(6, 0, 16, 0.95);
+  border-bottom-color: rgba(180, 0, 255, 0.2);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+.logo img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 45, 120, 0.4);
+  box-shadow: 0 0 16px rgba(255, 45, 120, 0.3);
+  object-fit: cover;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+}
+.brandName {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 16px;
+  font-weight: 900;
+  background: linear-gradient(90deg, #fff, var(--hot));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+}
+.brandSub {
+  font-family: 'Space Mono', monospace;
+  font-size: 7px;
+  letter-spacing: 3px;
+  color: var(--electric);
+  opacity: 0.6;
+  text-transform: uppercase;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  list-style: none;
+}
+.links a {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.links a:hover { color: var(--hot); }
+
+.cta {
+  background: linear-gradient(135deg, var(--pink), var(--purple)) !important;
+  color: #fff !important;
+  font-family: 'Orbitron', sans-serif !important;
+  font-size: 9px !important;
+  font-weight: 700 !important;
+  padding: 10px 22px;
+  border-radius: 8px;
+  box-shadow: 0 0 20px rgba(255, 45, 120, 0.35);
+  transition: box-shadow 0.2s, transform 0.2s !important;
+}
+.cta:hover {
+  box-shadow: 0 0 32px rgba(255, 45, 120, 0.6) !important;
+  transform: translateY(-1px);
+}
